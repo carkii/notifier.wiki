@@ -95,7 +95,7 @@
                 </div>
             </div>
         </div>
-    {!! Notifier::break(0,0,1)->get()->first() !!}
+    {!! Notifier::break(0,0,1)->get()->first()/* break($days,$hours,$minutes) is function to add a period between notifications */ !!}
     {!! Notifier::addStylesAndScriptes() !!}
     </body>
 </html>
