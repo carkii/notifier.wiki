@@ -1,5 +1,4 @@
-<!doctype html>
-<html lang="{{ app()->getLocale() }}">
+`<html lang="{{ app()->getLocale() }}">
     <head>
         <meta charset="utf-8">
         <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -97,4 +96,4 @@
     {!! Notifier::break(0,0,1)->get()->first() !!}
     {!! Notifier::addStylesAndScriptes() !!}
     </body>
-</html>
+</html>`
